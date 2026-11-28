@@ -6,33 +6,29 @@
 margin: 0; font-family: "Ubuntu", sans-serif;
 
 }
-body{ 
+body{
   background-image: linear-gradient(#f5caca4f, #6cb2c491);
-  height:100vh;
-  display:flex;
-  justify-content:center;
-  align-items:center;
-  width:100%;
-
+  min-height: 100vh;
+  overflow: hidden;
 }
 a{
   text-decoration:none;
   color:white;
 }
 .container{
-  background-image: linear-gradient(#6df7fc71, #4988bb8c),url(ca-times.brightspotcdn.webp);
+  background-image: linear-gradient(to right, #328dcad3 0%, #0c0c0e55 100%), url(ca-times.brightspotcdn.webp);
   background-size: cover;
   background-position: center;
+  background-repeat: no-repeat;
   position: relative;
-  width:100%;
-  height:100vh;
+  width: 100%;
+  min-height: 100vh;
 }
 .container:hover{
-  background-image: linear-gradient(#6df7fc71, #04050e8c),url(ca-times.brightspotcdn.webp);
+  background-image: linear-gradient(to right, #0d1c9c67 0%, #0c0c0e55 100%), url(ca-times.brightspotcdn.webp);
   background-size: cover;
   background-position: center;
-
-
+  background-repeat: no-repeat;
 }
 header{
   display:flex;
@@ -42,17 +38,18 @@ header{
   padding:10px;
 }
 .logo{
-  font-size:40px;;
-  text-transform:uppercase;}
+  font-size: clamp(24px, 4vw, 40px);
+  text-transform: uppercase;
+}
 
 ul{
-  width: 60%;
+  width: min(60%, 700px);
   list-style:none;
   display:flex;
   justify-content:space-evenly;
   align-items:center;
   direction:rtl;
-
+  gap: 20px;
 }
 ul a{
 border-bottom: 2px solid  transparent;
@@ -65,16 +62,22 @@ ul a:hover{
   position:absolute;
   top:50%;
   right:8%;
-  width:45%;
+  width: min(45%, 600px);
   transform:translateY(-50%);
   color:white;
 }
 .content p{ 
-
-
+  max-width: 350px;
+  padding: 20px 0;
+  letter-spacing: 2px;
+  line-height: 1.4;
 }
 .content h2{
-font-size:100px;
-font-transform: uppercase;
-
+  font-size: clamp(64px, 10vw, 100px);
+  text-transform: uppercase;
+}
+.content button:hover{
+  background-color: #6df7fc;
+  color:black;
+  border: 1px solid black;
 }
